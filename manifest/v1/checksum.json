@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T14:04:58.713434+09:00",
+  "generated_at": "2026-12-03T18:34:30.142755+09:00",
   "files": {
-    "market_ranking.json.gz": "sha256:067e77f04737f474983e6ff55bebccc79180c35546970049a8aed3ecbf4ed3e5",
-    "pattern_match.json.gz": "sha256:bc89f774fdff0741188f93772922a185336fe8e9d714d699359ac10aafa957d9"
+    "market_ranking.json.gz": "sha256:0bb0a8ce2b3d4b4458d464f8708f8c0e24fa62c8e673d9463506787721848f76",
+    "pattern_match.json.gz": "sha256:dc694152e34674d4cb5f2d98100e613f3ba4eef450b13afbf0e8ba10264b2493"
   }
 }
